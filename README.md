@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm StacyPanther 🔧
 
-<!--
-**StacyPanther/StacyPanther** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer who big on guitar
 
-Here are some ideas to get you started:
+> Hi, I'm an open-source maintainer. Playing with databases. Writes Perl. Loves tennis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly side projects and web performance.
+
+**Any fun fact?**
+I have rewritten this README more than once.
+
+**What do you work with?**
+`C++ & Python` · `Go & Docker` · `TypeScript` · `TypeScript & Next.js` · `Scala` · `Elixir`.
+
+**What do you do?**
+I'm a frontend developer. There is no place like ~. Based in Princeton, USA.
+
+**What do you do outside of code?**
+Big on painting. Happiest with a coffee and a blank page.
+
+**Which languages do you speak?**
+Speaks Greek.
